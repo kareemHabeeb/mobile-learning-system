@@ -1,0 +1,18 @@
+{
+  "name": "Mobile Learning Environment System (MLES)",
+  "short_name": "MLES",
+  "description": "Undergraduate mobile-first digital learning environment for lecture materials, interactive quizzes, and academic progress tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
